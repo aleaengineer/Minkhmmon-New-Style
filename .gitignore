@@ -1,0 +1,14 @@
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- editor / temp ---
+*.swp
+*~
+*.tmp
+*.log
+
+# --- runtime artifacts ---
+sess_*
+*.session
